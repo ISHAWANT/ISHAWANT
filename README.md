@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋</h1>
+<h1 align="center">Hi I'm Ishawant Kumar👋</h1>
 <h3 align="center">Data Scientist with skills in Machine Learning, Deep Learning, and NLP</h3> 
 
 <p>I have worked on frameworks such as Tensorflow, Keras, Scikit-learn, and Flask. I have built several End to End projects with machine learning, deep learning, and NLP. My key skills in data science projects include EDA, feature Engineering, data cleaning.</p>
@@ -27,4 +27,3 @@
     <img src='https://github-readme-streak-stats.herokuapp.com/?user=ARTpixelX&theme=gotham&hide_border=true'>
 </p>
 
-tg:@qunneea
